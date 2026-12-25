@@ -1,0 +1,28 @@
+# Neutral publication starting point. Set physical size, labels, palette, and format per target venue.
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.transparent: False
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans
+font.size: 8
+axes.labelsize: 8
+axes.titlesize: 9
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+xtick.labelsize: 7
+ytick.labelsize: 7
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.major.size: 3
+ytick.major.size: 3
+legend.fontsize: 7
+legend.frameon: False
+lines.linewidth: 1.2
+lines.markersize: 4
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+savefig.dpi: 300
